@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harmonização Orofacial | Convite Exclusivo</title>
+  <meta name="description" content="Planejamento personalizado em Harmonização Orofacial com benefício exclusivo para novos pacientes." />
+  <style>
+    :root{
+      --bg:#080808;
+      --card:#111111;
+      --gold:#d4af37;
+      --gold2:#f1d77a;
+      --text:#f7f3ea;
+      --muted:#b9b3a8;
+      --line:#2a2417;
+      --white:#fff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{text-decoration:none;color:inherit}
+    .wrap{max-width:1080px;margin:auto;padding:0 20px}
+    .hero{
+      min-height:92vh;
+      display:flex;
+      align-items:center;
+      background:
+        radial-gradient(circle at 80% 15%, rgba(212,175,55,.12), transparent 28%),
+        linear-gradient(180deg,#0a0a0a 0%,#080808 100%);
+      border-bottom:1px solid var(--line);
+    }
+    .hero-grid{
+      width:100%;
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:48px;
+      align-items:center;
+      padding:68px 0;
+    }
+    .eyebrow{
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      font-size:12px;
+      color:var(--gold2);
+      margin-bottom:18px;
+    }
+    h1,h2,h3{font-family: Georgia, 'Times New Roman', serif;margin:0}
+    h1{font-size:clamp(42px,7vw,78px);line-height:1.02;font-weight:500}
+    h1 span{color:var(--gold)}
+    .lead{font-size:20px;color:var(--muted);max-width:680px;margin:24px 0}
+    .offer{
+      margin:28px 0;
+      padding:18px 20px;
+      border:1px solid var(--gold);
+      border-radius:14px;
+      background:rgba(212,175,55,.06);
+      max-width:570px;
+    }
+    .offer strong{color:var(--gold2);font-size:22px}
+    .cta{
+      display:inline-block;
+      background:linear-gradient(135deg,var(--gold),var(--gold2));
+      color:#0a0a0a;
+      font-weight:800;
+      padding:16px 24px;
+      border-radius:999px;
+      box-shadow:0 8px 30px rgba(212,175,55,.18);
+    }
+    .micro{font-size:13px;color:#8e887d;margin-top:12px}
+    .portrait{
+      aspect-ratio:4/5;
+      border-radius:28px;
+      border:1px solid rgba(212,175,55,.4);
+      background:
+        linear-gradient(135deg,rgba(212,175,55,.12),transparent),
+        #151515;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:30px;
+      color:#918b7f;
+    }
+    section{padding:84px 0;border-bottom:1px solid #171717}
+    .center{text-align:center;max-width:800px;margin:auto}
+    .center h2,.section-title{font-size:clamp(34px,5vw,52px);font-weight:500}
+    .center p,.section-intro{color:var(--muted);font-size:18px}
+    .gold{color:var(--gold)}
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:18px;
+      margin-top:40px;
+    }
+    .card{
+      padding:26px;
+      background:var(--card);
+      border:1px solid #242018;
+      border-radius:18px;
+    }
+    .card h3{font-size:24px;color:var(--gold2);margin-bottom:10px}
+    .card p{color:var(--muted);margin:0}
+    .beforeafter{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+      margin-top:36px;
+    }
+    .case{
+      min-height:330px;
+      border-radius:18px;
+      border:1px dashed #4a3e20;
+      background:#101010;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:#777166;
+      padding:24px;
+    }
+    .why{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:30px;
+      align-items:start;
+    }
+    .why ul{padding-left:20px;color:var(--muted)}
+    .why li{margin:12px 0}
+    .quote{
+      padding:32px;
+      border-left:3px solid var(--gold);
+      background:#0f0f0f;
+      border-radius:0 18px 18px 0;
+      font-family:Georgia,serif;
+      font-size:26px;
+    }
+    .final{
+      text-align:center;
+      padding:90px 20px 110px;
+      background:
+        radial-gradient(circle at 50% 0%,rgba(212,175,55,.13),transparent 34%),
+        #080808;
+    }
+    .final h2{font-size:clamp(38px,6vw,64px);font-weight:500}
+    .final p{color:var(--muted);font-size:18px;max-width:760px;margin:18px auto 28px}
+    .sticky{
+      position:fixed;
+      z-index:50;
+      bottom:14px;
+      left:50%;
+      transform:translateX(-50%);
+      width:min(92%,520px);
+      display:none;
+    }
+    .sticky a{
+      display:block;
+      text-align:center;
+      background:linear-gradient(135deg,var(--gold),var(--gold2));
+      color:#050505;
+      font-weight:800;
+      padding:15px 18px;
+      border-radius:999px;
+      box-shadow:0 8px 30px rgba(0,0,0,.5);
+    }
+    footer{
+      padding:36px 20px 92px;
+      text-align:center;
+      color:#797368;
+      font-size:13px;
+    }
+    @media (max-width:850px){
+      .hero-grid,.why{grid-template-columns:1fr}
+      .portrait{max-width:560px;width:100%;margin:auto}
+      .cards{grid-template-columns:1fr 1fr}
+      .beforeafter{grid-template-columns:1fr}
+      .sticky{display:block}
+    }
+    @media (max-width:560px){
+      section{padding:64px 0}
+      .cards{grid-template-columns:1fr}
+      .lead{font-size:18px}
+      .hero{min-height:auto}
+      .hero-grid{padding:48px 0 68px}
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Convite exclusivo • Harmonização Orofacial</div>
+      <h1>Harmonização que respeita <span>a sua identidade.</span></h1>
+      <p class="lead">Realce seus traços, preserve sua essência e descubra um planejamento facial desenvolvido para você.</p>
+
+      <div class="offer">
+        Você recebeu um convite especial com <strong>25% de benefício</strong> em seu planejamento de Harmonização Orofacial.*
+      </div>
+
+      <a class="cta" href="https://wa.me/55SEUNUMERO?text=Ol%C3%A1%2C%20recebi%20o%20convite%20com%2025%25%20de%20benef%C3%ADcio%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank">
+        AGENDAR MINHA AVALIAÇÃO
+      </a>
+      <div class="micro">Atendimento personalizado • São Paulo</div>
+    </div>
+
+    <div class="portrait">
+      <div>
+        <strong style="color:#d4af37;font-size:22px;">SUA FOTO PROFISSIONAL</strong><br><br>
+        Substitua esta área por uma imagem vertical elegante, com fundo neutro ou preto.
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap center">
+    <div class="eyebrow">Filosofia de atendimento</div>
+    <h2>Não é sobre mudar o seu rosto.<br><span class="gold">É sobre entender o que ele precisa.</span></h2>
+    <p>Cada face possui proporções, características e necessidades diferentes. O planejamento é individualizado, buscando equilíbrio, naturalidade e valorização dos seus próprios traços.</p>
+    <p style="font-family:Georgia,serif;color:#d4af37;font-size:24px;margin-top:30px;">A arte de esculpir faces.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Planejamento personalizado</div>
+    <h2 class="section-title">Possibilidades de tratamento</h2>
+    <p class="section-intro">A indicação é definida após avaliação clínica individual.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Contorno Facial</h3>
+        <p>Planejamento de queixo, mandíbula e região malar para maior equilíbrio das proporções faciais.</p>
+      </div>
+      <div class="card">
+        <h3>Rejuvenescimento</h3>
+        <p>Estratégias voltadas à sustentação, harmonia e melhora dos sinais do envelhecimento facial.</p>
+      </div>
+      <div class="card">
+        <h3>Escultura Labial</h3>
+        <p>Contorno, definição e proporção com foco em resultado elegante e compatível com sua anatomia.</p>
+      </div>
+      <div class="card">
+        <h3>Full Face</h3>
+        <p>Planejamento global da face, considerando estrutura, proporções, objetivos e indicação clínica.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Resultados</div>
+    <h2 class="section-title">Naturalidade que pode ser percebida — sem apagar quem você é.</h2>
+
+    <div class="beforeafter">
+      <div class="case">ANTES E DEPOIS 01<br><small>Inserir foto autorizada</small></div>
+      <div class="case">ANTES E DEPOIS 02<br><small>Inserir foto autorizada</small></div>
+      <div class="case">ANTES E DEPOIS 03<br><small>Inserir foto autorizada</small></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap why">
+    <div>
+      <div class="eyebrow">Experiência</div>
+      <h2 class="section-title">Seu tratamento começa antes do procedimento.</h2>
+      <ul>
+        <li>Avaliação facial individualizada</li>
+        <li>Planejamento de acordo com suas proporções</li>
+        <li>Indicações pautadas por necessidade clínica</li>
+        <li>Busca por resultados equilibrados e naturais</li>
+        <li>Acompanhamento profissional</li>
+      </ul>
+    </div>
+    <div class="quote">
+      “Seu rosto não precisa seguir um padrão. Ele precisa de um planejamento que faça sentido para você.”
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="eyebrow">Seu convite</div>
+    <h2>Descubra o seu <span class="gold">planejamento facial.</span></h2>
+    <p>Utilize o benefício exclusivo de 25% destinado aos novos pacientes desta campanha e agende sua avaliação.</p>
+    <a class="cta" href="https://wa.me/55SEUNUMERO?text=Ol%C3%A1%2C%20recebi%20o%20convite%20com%2025%25%20de%20benef%C3%ADcio%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank">
+      QUERO AGENDAR MINHA AVALIAÇÃO
+    </a>
+    <div class="micro" style="margin-top:18px;">*Benefício sujeito à avaliação, indicação clínica, disponibilidade e condições da campanha.</div>
+  </div>
+</section>
+
+<div class="sticky">
+  <a href="https://wa.me/55SEUNUMERO?text=Ol%C3%A1%2C%20recebi%20o%20convite%20com%2025%25%20de%20benef%C3%ADcio%20e%20gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank">AGENDAR PELO WHATSAPP</a>
+</div>
+
+<footer>
+  © 2026 • Harmonização Orofacial • São Paulo<br>
+  Conteúdo informativo. Resultados e indicações variam conforme avaliação individual.
+</footer>
+
+</body>
+</html>
